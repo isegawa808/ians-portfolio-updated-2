@@ -1,0 +1,63 @@
+/********************************
+Bootstrap Variables Override
+**********************************/
+:root {
+    /* Replace your primary color from your UI Kit */
+    --bs-primary: #FEB272;
+
+    /* Replace your secondary color from your UI Kit  */
+    --secondary-color: #000000;
+
+    --button-color: #FFFFFF;
+
+    /* Replace the main body font from your UI Kit */
+   
+  --bs-body-font-family: 'Road Rage', sans-serif;
+  --bs-font-sans-serif: 'Road Rage', sans-serif;
+
+ }
+ 
+  /********************************
+Global Styles and UI Components
+**********************************/
+.navbar {
+    /* Optional: Make the navbar background transparent */
+    background-color: #FEB272;
+ 
+    /* Optional: Move the navbar is positioned over the hero */
+    position: absolute;
+
+    /* Optional: Stretch the navbar across the full width */
+    width: 100%;
+
+    
+}
+
+
+footer {
+    /* Change footer background color */
+    background-color: var(--bs-primary);
+    /* Optional: Change footer text color to white using variable */
+    color: var(--bs-white);
+    /* Optional: Center footer elements */
+    text-align: center;
+}
+
+footer .footer-social {
+    /* Optional: Change size of footer icon */
+    width:24px;
+    margin:.5rem
+}
+
+.btn-primary {
+    /* Optional: Change primary button background color to primary color */
+    background-color: var(--bs-primary);
+    /* Optional: Remove primary button outline */
+    border: none;
+}
+
+.btn-primary:hover {
+    /* Optional: Change primary button hover state background and text color  */
+    background-color: var(--secondary-color);
+    color: var(--bs-dark);
+}
